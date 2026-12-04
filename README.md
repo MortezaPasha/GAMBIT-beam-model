@@ -15,7 +15,7 @@ channels (`FREQS = np.arange(856, 1712, 0.8359375)[:900]`, MHz),
 shifts. The beam at a channel is the base beam zoomed and shifted with that
 channel's parameters (JAX `map_coordinates` / `vmap`).
 
-printf '\041[Comparison of the GAMBIT and Eidos beam models at 1107 MHz](Examples/Comparison_beam_models_GAMBIT_Eidos_1107MHz.png)\n'
+l[Comparison of the GAMBIT and Eidos beam models at 1107 MHz](Examples/Comparison_beam_models_GAMBIT_Eidos_1107MHz.png)
 
 ## Install
 
