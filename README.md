@@ -15,6 +15,8 @@ channels (`FREQS = np.arange(856, 1712, 0.8359375)[:900]`, MHz),
 shifts. The beam at a channel is the base beam zoomed and shifted with that
 channel's parameters (JAX `map_coordinates` / `vmap`).
 
+printf '\041[MeerKAT L-band array-average Stokes I beam](examples\Comparison_beam_models_GAMBIT_Eidos_1107MHz-7.pdf)\n'
+
 
 ## Install
 
